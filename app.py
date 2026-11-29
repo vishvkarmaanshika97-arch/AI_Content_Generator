@@ -81,7 +81,7 @@ if st.button("✨ Generate Content", use_container_width=True):
             with st.spinner("AI is creating your content..."):
 
                 response = client.models.generate_content(
-                    model="gemini-3.8-flash",
+                    model="gemini-3.1-flash-lite",
                     contents=prompt
                 )
 
